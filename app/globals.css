@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-950 text-slate-700 antialiased;
+}
+
+@layer utilities {
+  /* Онцлох текст: navy → хөх (зөөлөн) */
+  .text-gradient {
+    background-image: linear-gradient(90deg, #002766 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-500 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950;
+  }
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-brand-500 shadow-sm transition hover:bg-slate-100;
+  }
+  /* Градиент хүрээтэй товч / карт: дотор нь тогтмол өнгө, зөвхөн хүрээ нь градиент */
+  .btn-ghost {
+    --ga: 0.7;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-brand-500 transition;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(#fff, #fff) padding-box,
+      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+  }
+  .btn-ghost:hover { --ga: 1; }
+  .card {
+    --ga: 0.55;
+    @apply rounded-2xl shadow-sm transition;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(#fff, #fff) padding-box,
+      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+  }
+  .card:hover { --ga: 1; }
+  .card-dark {
+    background:
+      linear-gradient(#002766, #002766) padding-box,
+      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+  }
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl;
+  }
+  .input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500;
+  }
+}
