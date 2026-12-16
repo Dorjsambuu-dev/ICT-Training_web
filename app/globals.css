@@ -42,22 +42,44 @@ body {
     border: 1.5px solid transparent;
     background:
       linear-gradient(#fff, #fff) padding-box,
-      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+      linear-gradient(
+          120deg,
+          rgba(26, 134, 250, var(--ga)),
+          rgba(165, 47, 239, var(--ga)),
+          rgba(240, 64, 140, var(--ga))
+        )
+        border-box;
   }
-  .btn-ghost:hover { --ga: 1; }
+  .btn-ghost:hover {
+    --ga: 1;
+  }
   .card {
     --ga: 0.55;
     @apply rounded-2xl shadow-sm transition;
     border: 1.5px solid transparent;
     background:
       linear-gradient(#fff, #fff) padding-box,
-      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+      linear-gradient(
+          120deg,
+          rgba(26, 134, 250, var(--ga)),
+          rgba(165, 47, 239, var(--ga)),
+          rgba(240, 64, 140, var(--ga))
+        )
+        border-box;
   }
-  .card:hover { --ga: 1; }
+  .card:hover {
+    --ga: 1;
+  }
   .card-dark {
     background:
       linear-gradient(#002766, #002766) padding-box,
-      linear-gradient(120deg, rgba(26,134,250,var(--ga)), rgba(165,47,239,var(--ga)), rgba(240,64,140,var(--ga))) border-box;
+      linear-gradient(
+          120deg,
+          rgba(26, 134, 250, var(--ga)),
+          rgba(165, 47, 239, var(--ga)),
+          rgba(240, 64, 140, var(--ga))
+        )
+        border-box;
   }
   .section-title {
     @apply text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl;
