@@ -38,84 +38,146 @@ export const categories = [
 
 export const courses: Course[] = [
   {
-    slug: "network-fundamentals",
-    title: "Сүлжээний суурь сургалт",
+    slug: "cisco-ccna-enterprise",
+    title: "Cisco CCNA Enterprise",
     category: "Сүлжээ",
     level: "Анхан",
-    duration: "8 долоо хоног",
-    price: 650000,
-    summary:
-      "IP сүлжээ, routing, switching-ийн үндсийг практик лабораторитойгоор эзэмшинэ.",
+    duration: "5 өдөр | 40 цаг",
+    price: 1500000,
+    logo: "/photo/ccna.png",
+    summary: "Сүлжээний суурь мэдлэгээс автоматжуулалт хүртэл.",
     description:
-      "Сүлжээний инженерээр ажиллахыг хүсэгч, IT-ийн салбарт шинээр орж буй хүмүүст зориулсан суурь сургалт. Онолыг бодит лабораторийн даалгавартай хослуулан заана.",
+      "Cisco CCNA нь сүлжээний инженерийн чиглэлийн олон улсад хүлээн зөвшөөрөгдсөн сертификат. Сургалтаар сүлжээний суурь, switching, routing, IP үйлчилгээ, аюулгүй байдлын суурь болон сүлжээний автоматжуулалтын үндсийг системтэй эзэмшинэ.",
     outcomes: [
-      "OSI болон TCP/IP загварыг ойлгож тайлбарлах",
-      "IPv4 хаяглалт, subnetting хийх",
-      "Switch, router-ийг үндсэн түвшинд тохируулах",
-      "VLAN, static болон dynamic routing-ийг турших",
+      "CCNA шалгалтын сэдвүүдийг системтэй эзэмших",
+      "IPv4 / IPv6 хаяглалт, subnetting хийх",
+      "Switch, router-ийг тохируулж VLAN, OSPF турших",
+      "ACL, port security зэрэг аюулгүй байдлын үндсийг хэрэглэх",
+      "Сүлжээний автоматжуулалтын үндсийг ойлгох",
     ],
     syllabus: [
       {
-        title: "Сүлжээний үндэс",
-        topics: ["OSI / TCP-IP", "Ethernet, MAC", "IPv4 хаяглалт"],
+        title: "Network Fundamentals",
+        topics: [
+          "Router, switch, firewall, access point",
+          "TCP / UDP",
+          "IPv4, IPv6 хаяглалт",
+          "Wireless, virtualization, cloud-ийн суурь",
+        ],
       },
       {
-        title: "Switching",
-        topics: ["VLAN, trunk", "Spanning Tree", "EtherChannel"],
+        title: "Network Access",
+        topics: ["VLAN, trunk", "Spanning Tree", "EtherChannel", "CDP / LLDP"],
       },
-      { title: "Routing", topics: ["Static route", "OSPF", "NAT, DHCP"] },
       {
-        title: "Практик төсөл",
-        topics: ["Салбар оффисын сүлжээ", "Алдаа илрүүлэх", "Баримтжуулалт"],
+        title: "IP Connectivity",
+        topics: [
+          "Routing table",
+          "Static route",
+          "OSPFv2",
+          "First-hop redundancy",
+        ],
+      },
+      {
+        title: "IP Services",
+        topics: ["NAT", "DHCP, DNS", "NTP", "SNMP, Syslog", "QoS"],
+      },
+      {
+        title: "Security Fundamentals",
+        topics: [
+          "Аюулгүй байдлын үндсэн ойлголт",
+          "ACL",
+          "Port security",
+          "VPN",
+          "Wireless security",
+        ],
+      },
+      {
+        title: "Automation and Programmability",
+        topics: [
+          "Controller-based networking",
+          "REST API",
+          "JSON",
+          "Тохиргооны автоматжуулалтын хэрэгслүүд",
+        ],
       },
     ],
-    instructor: "Б. Ганбаатар",
-    logo: "/photo/ccna.png",
+    instructor: "Г. Энхбаяр",
   },
   {
-    slug: "cyber-security-essentials",
-    title: "Кибер аюулгүй байдлын үндэс",
+    slug: "ec-council-ceh-v13",
+    title: "EC-Council CEHv13 - Certified Ethical Hacker",
     category: "Аюулгүй байдал",
     level: "Дунд",
-    duration: "10 долоо хоног",
-    price: 890000,
-    summary:
-      "Эрсдэлийн үнэлгээ, халдлагын төрөл, хамгаалалтын арга хэрэгслийг лабораторид судална.",
+    duration: "5 өдөр | 40 цаг",
+    price: 5000000,
+    logo: "/photo/ceh.png",
+    summary: "Ethical hacking-ийн аргачлал эзэмшинэ.",
     description:
-      "Мэдээллийн аюулгүй байдлын салбарт мэргэжил олж авах гол суурь мэдлэгийг өгнө. Халдагч болон хамгаалагчийн хоёр талаас нь харж сурна.",
+      "CEH нь EC-Council-ийн олон улсад хүлээн зөвшөөрөгдсөн ethical hacking-ийн сертификат. Халдагчийн ашигладаг арга, хэрэгслийг хууль ёсны хүрээнд судалж, байгууллагын системийн эмзэг байдлыг илрүүлж, засах чадвар эзэмшинэ.",
     outcomes: [
-      "Түгээмэл халдлагын төрлүүдийг ялгах",
-      "Эмзэг байдлын сканнер ажиллуулж тайлан гаргах",
-      "Лог шинжилгээ хийж, үйл явдлыг илрүүлэх",
-      "Байгууллагын аюулгүй байдлын бодлого боловсруулах",
+      "CEH шалгалтын 20 модулийг системтэй эзэмших",
+      "Footprinting, scanning, enumeration аргуудыг ойлгох",
+      "Систем, сүлжээ, вэб аппликейшний эмзэг байдлыг илрүүлэх",
+      "Түгээмэл халдлагын техникүүд болон хамгаалах аргыг ялгах",
     ],
     syllabus: [
       {
-        title: "Аюулгүй байдлын суурь",
-        topics: ["CIA triad", "Эрсдэлийн удирдлага", "Стандартууд"],
+        title: "Суурь ба мэдээлэл цуглуулалт",
+        topics: [
+          "Introduction to Ethical Hacking",
+          "Footprinting and Reconnaissance",
+          "Scanning Networks",
+          "Enumeration",
+          "Vulnerability Analysis",
+        ],
       },
       {
-        title: "Халдлага ба хамгаалалт",
-        topics: ["Web халдлага", "Сүлжээний халдлага", "Social engineering"],
+        title: "Системийн халдлага",
+        topics: [
+          "System Hacking",
+          "Malware Threats",
+          "Sniffing",
+          "Social Engineering",
+        ],
       },
       {
-        title: "Хяналт ба илрүүлэлт",
-        topics: ["SIEM", "Лог шинжилгээ", "Incident response"],
+        title: "Сүлжээ ба сервер",
+        topics: [
+          "Denial-of-Service",
+          "Session Hijacking",
+          "Evading IDS, Firewalls, and Honeypots",
+          "Hacking Web Servers",
+        ],
+      },
+      {
+        title: "Вэб аппликейшн",
+        topics: ["Hacking Web Applications", "SQL Injection"],
+      },
+      {
+        title: "Wireless, Mobile, IoT",
+        topics: [
+          "Hacking Wireless Networks",
+          "Hacking Mobile Platforms",
+          "IoT and OT Hacking",
+        ],
+      },
+      {
+        title: "Cloud ба Cryptography",
+        topics: ["Cloud Computing", "Cryptography"],
       },
     ],
-    instructor: "Д. Тэмүүлэн",
-    logo: "/photo/ceh.png",
+    instructor: "Идэртулга",
   },
   {
     slug: "cissp",
     title: "CISSP - Мэдээллийн аюулгүй байдлын мэргэжилтний бэлтгэл",
     category: "Аюулгүй байдал",
     level: "Ахисан",
-    duration: "Удахгүй зарлана",
+    duration: "5 өдөр | 40 цаг",
     logo: "/photo/cissp.jpg",
-    price: 0, // 0 бол "Үнийн санал авах" гэж харагдана
-    summary:
-      "ISC2 CISSP шалгалтын 8 domain-ийг бүрэн хамарсан бэлтгэл сургалт.",
+    price: 3300000,
+    summary: "ISC2 CISSP шалгалтын 8 domain-ийг бүрэн хамарна.",
     description:
       "CISSP (Certified Information Systems Security Professional) нь ISC2-ийн олон улсад хүлээн зөвшөөрөгдсөн мэдээллийн аюулгүй байдлын мэргэшлийн сертификат. Сургалтаар аюулгүй байдлын эрсдэл, архитектур, хандалтын удирдлага, үйл ажиллагааны чиглэлийн мэдлэгийг системтэй эзэмшиж, шалгалтад бэлтгэнэ.",
     info: {
@@ -148,19 +210,135 @@ export const courses: Course[] = [
       { title: "Domain 7 – Security Operations", topics: [] },
       { title: "Domain 8 – Software Development Security", topics: [] },
     ],
-    instructor: "Удахгүй зарлана",
+    instructor: "Болор-Үжин",
     instructorBio:
       "Багшийн зураг, туршлага, эзэмшсэн сертификат, мэргэжлийн танилцуулга удахгүй нэмэгдэнэ.",
+  },
+  {
+    slug: "cisco-ccnp-encor",
+    title: "Cisco CCNP ENCOR",
+    category: "Сүлжээ",
+    level: "Ахисан",
+    duration: "Удахгүй зарлана",
+    logo: "/photo/ccnp-encor.png",
+    price: 0, // 0 бол "Үнийн санал авах" гэж харагдана
+    // logo: "/photo/ccnp.png", // лого файлаа public/photo/ руу хийгээд нээнэ
+    summary: "Enterprise сүлжээний core технологийг гүнзгийрүүлнэ.",
+    description:
+      "ENCOR (Implementing and Operating Cisco Enterprise Network Core Technologies) нь CCNP Enterprise сертификатын үндсэн шалгалт. Enterprise сүлжээний архитектур, виртуалчлал, дэд бүтэц, аюулгүй байдал, автоматжуулалтын чиглэлээр гүнзгийрүүлсэн мэдлэг олгоно.",
+    outcomes: [
+      "ENCOR шалгалтын сэдвүүдийг системтэй эзэмших",
+      "Enterprise сүлжээний архитектурыг төлөвлөх, тайлбарлах",
+      "Layer 2, Layer 3 дэд бүтцийг (OSPF, EIGRP, BGP) тохируулах",
+      "Сүлжээний аюулгүй байдал, автоматжуулалтын үндсийг хэрэглэх",
+    ],
+    syllabus: [
+      {
+        title: "Architecture",
+        topics: [
+          "Enterprise сүлжээний дизайн",
+          "Wireless архитектур",
+          "SD-WAN, SD-Access",
+        ],
+      },
+      {
+        title: "Virtualization",
+        topics: ["Hypervisor, виртуал машин", "VRF", "GRE, IPsec туннель"],
+      },
+      {
+        title: "Infrastructure",
+        topics: [
+          "Layer 2 (STP, EtherChannel)",
+          "Layer 3 (OSPF, EIGRP, BGP)",
+          "Wireless",
+          "IP үйлчилгээ",
+        ],
+      },
+      {
+        title: "Network Assurance",
+        topics: ["Diagnostic хэрэгслүүд", "SNMP, Syslog", "NetFlow", "IP SLA"],
+      },
+      {
+        title: "Security",
+        topics: [
+          "Төхөөрөмжийн хандалтын хяналт",
+          "ACL",
+          "802.1X",
+          "Wireless security",
+        ],
+      },
+      {
+        title: "Automation",
+        topics: [
+          "Python-ий үндэс",
+          "REST API",
+          "NETCONF, RESTCONF, YANG",
+          "Тохиргооны автоматжуулалт",
+        ],
+      },
+    ],
+    instructor: "Удахгүй зарлана",
+  },
+  {
+    slug: "cisco-devnet-associate",
+    title: "Cisco DevNet Associate",
+    category: "Хөгжүүлэлт",
+    level: "Дунд",
+    logo: "/photo/cisco-devnet.png",
+    duration: "Удахгүй зарлана",
+    price: 0, // 0 бол "Үнийн санал авах" гэж харагдана
+    // logo: "/photo/devnet.png", // лого файлаа public/photo/ руу хийгээд нээнэ
+    summary: "API, программчлалаар сүлжээг автоматжуулна.",
+    description:
+      "DevNet Associate нь программ хангамж хөгжүүлэлт, API, сүлжээний автоматжуулалтыг хослуулсан Cisco-ийн сертификат. Python, REST API, Cisco-ийн платформууд болон application deployment-ийн үндсийг сургана.",
+    outcomes: [
+      "DevNet Associate шалгалтын сэдвүүдийг системтэй эзэмших",
+      "Python, Git ашиглан энгийн автоматжуулалт бичих",
+      "REST API-тай ажиллаж, JSON өгөгдөл боловсруулах",
+      "Application deployment болон аюулгүй байдлын үндсийг ойлгох",
+    ],
+    syllabus: [
+      {
+        title: "Software Development and Design",
+        topics: [
+          "Python",
+          "Git",
+          "JSON, XML, YAML",
+          "Software design, testing",
+        ],
+      },
+      {
+        title: "Understanding and Using APIs",
+        topics: ["REST API", "Authentication", "Webhooks"],
+      },
+      {
+        title: "Cisco Platforms and Development",
+        topics: ["Meraki", "DNA Center", "Webex"],
+      },
+      {
+        title: "Application Deployment and Security",
+        topics: ["CI/CD", "Docker, container", "Аппликейшний аюулгүй байдал"],
+      },
+      {
+        title: "Infrastructure and Automation",
+        topics: ["Model-driven programmability", "Тохиргооны автоматжуулалт"],
+      },
+      {
+        title: "Network Fundamentals",
+        topics: ["OSI / TCP-IP", "IP хаяглалт", "DHCP, DNS"],
+      },
+    ],
+    instructor: "Удахгүй зарлана",
   },
   {
     slug: "web-development-nextjs",
     title: "Вэб хөгжүүлэлт: React & Next.js",
     category: "Хөгжүүлэлт",
     level: "Дунд",
+    logo: "/photo/next-js.png",
     duration: "12 долоо хоног",
     price: 990000,
-    summary:
-      "Орчин үеийн вэб аппликейшныг React, Next.js, TypeScript ашиглан эхнээс нь дуустал бүтээнэ.",
+    summary: "React, Next.js, TypeScript-ээр вэб бүтээнэ.",
     description:
       "Frontend болон backend-ийн холбоог ойлгуулж, жинхэнэ төсөл дээр суурилан заана. Сургалтын төгсгөлд өөрийн портфолио төсөлтэй болно.",
     outcomes: [
@@ -192,9 +370,9 @@ export const courses: Course[] = [
     category: "Дата & AI",
     level: "Анхан",
     duration: "8 долоо хоног",
+    logo: "/photo/python.webp",
     price: 720000,
-    summary:
-      "Python, pandas ашиглан өгөгдөл цэвэрлэх, шинжлэх, дүрслэх чадвар эзэмшинэ.",
+    summary: "Python, pandas-аар өгөгдөл цэвэрлэж, шинжилнэ.",
     description:
       "Программчлалын туршлага багатай хүмүүс ч шууд эхэлж болно. Бодит өгөгдлийн багц дээр ажиллаж, тайлан бэлтгэнэ.",
     outcomes: [
@@ -225,9 +403,9 @@ export const courses: Course[] = [
     category: "Cloud & DevOps",
     level: "Ахисан",
     duration: "10 долоо хоног",
+    logo: "/photo/devops.png",
     price: 1150000,
-    summary:
-      "Контейнер, CI/CD, Kubernetes кластерыг бодит орчинд байршуулж, удирдаж сурна.",
+    summary: "Docker, CI/CD, Kubernetes-ийг бодитоор хэрэглэнэ.",
     description:
       "Хөгжүүлэгч болон системийн инженерүүдэд зориулсан ахисан түвшний сургалт. Автоматжуулалт, найдвартай deploy-ийн практикийг эзэмшүүлнэ.",
     outcomes: [
@@ -244,34 +422,91 @@ export const courses: Course[] = [
     instructor: "Ц. Батсайхан",
   },
   {
-    slug: "machine-learning-intro",
-    title: "Машин сургалтын танилцуулга",
+    slug: "microsoft-power-bi",
+    title: "Microsoft Power BI",
     category: "Дата & AI",
-    level: "Дунд",
-    duration: "9 долоо хоног",
-    price: 940000,
-    summary:
-      "Ангиллын болон регрессийн загваруудыг scikit-learn ашиглан бүтээж, үнэлж сурна.",
+    level: "Ахисан",
+    duration: "3 өдөр",
+    logo: "/photo/power-bi.webp",
+    price: 700000,
+    summary: "Тайлан, dashboard бүтээж, өгөгдлөө дүрсэлнэ.",
     description:
-      "Онолын суурийг практик төсөлтэй хослуулна. Random Forest, логистик регресс зэрэг алгоритмуудыг бодит өгөгдөл дээр турших болно.",
+      "Microsoft Power BI нь олон төрлийн мэдээлэл, өгөгдлийн эх үүсвэртэй холбогдсоноор тайлан бэлтгэх, өгөгдлийн чиг хандлагыг харуулах, өгөгдлийн дүрслэлийг хэрэгцээнд тулгуурлан янз бүрийн хэлбэрээр дүрсэлдэг. Эдгээр онцлог шинж чанарууд нь өгөгдлийн энгийн хүснэгт, графикаас төсөөлснөөс илүү өгөөжтэй, интерактив байх боломжийг хэрэглэгчдэд олгоно.",
     outcomes: [
-      "ML-ийн ажлын урсгалыг эхнээс нь дуустал ойлгох",
-      "Өгөгдөл бэлтгэж, feature боловсруулах",
-      "Загвар сургаж, нарийвчлалыг үнэлэх",
-      "Overfitting-ээс сэргийлэх аргуудыг хэрэглэх",
+      "Олон эх үүсвэрийн өгөгдөлтэй холбогдох",
+      "Query Editor ашиглан өгөгдлийг цэвэрлэж, хувиргах",
+      "DAX ашиглан тооцоолол, measure үүсгэх",
+      "Интерактив тайлан, dashboard бүтээх",
+      "Тайлан, dashboard-ийг нийтэлж, хуваалцах",
     ],
     syllabus: [
       {
-        title: "Суурь ойлголт",
-        topics: ["Supervised / unsupervised", "Train / test", "Metrics"],
+        title: "Analyzing Data with Self-Service BI",
+        topics: [
+          "Data Analysis and Visualization for Business Intelligence",
+          "Self-Service BI with Microsoft Power BI",
+        ],
       },
       {
-        title: "Алгоритмууд",
-        topics: ["Логистик регресс", "Decision tree", "Random Forest"],
+        title: "Connecting to Data",
+        topics: [
+          "Create Data Connections",
+          "Model Data with Relationships",
+          "Save Power BI Files",
+        ],
       },
       {
-        title: "Төсөл",
-        topics: ["Өгөгдөл сонгох", "Загвар сургах", "Үр дүн танилцуулах"],
+        title: "Performing Advanced Data Modeling and Shaping",
+        topics: [
+          "Clean and Transform Data with the Query Editor",
+          "Shape Data with the Query Editor",
+          "Combine and Manage Data Rows",
+        ],
+      },
+      {
+        title: "Visualizing Data with Power BI",
+        topics: ["Create Visualizations in Power BI", "Chart Data in Power BI"],
+      },
+      {
+        title: "Enhancing Data Analysis",
+        topics: [
+          "Enhance Analysis with Customized Visuals and Pages",
+          "Enhance Analysis with Tooltips",
+        ],
+      },
+      {
+        title: "Modeling Data with Calculations",
+        topics: [
+          "Create Calculations with Data Analysis Expressions (DAX)",
+          "Create Calculated Measures and Conditional Columns",
+        ],
+      },
+      {
+        title: "Creating Interactive Visualizations",
+        topics: [
+          "Create and Manage Data Hierarchies",
+          "Filter and Slice Reports",
+          "Create Dashboards in Power BI",
+        ],
+      },
+      {
+        title: "Performing Advanced Analysis",
+        topics: [
+          "Create Calculated Tables, Variables, and Parameters",
+          "Enhance Visuals with Statistical Analysis",
+          "Review Analysis Services Connection Options",
+        ],
+      },
+      {
+        title: "Publishing and Sharing Reports and Dashboards",
+        topics: ["Publish Reports", "Share Reports and Dashboards"],
+      },
+      {
+        title: "Extending Access to Power BI",
+        topics: [
+          "Access Reports Using Power BI Mobile",
+          "Extend Access with the Power BI API",
+        ],
       },
     ],
     instructor: "С. Болормаа",

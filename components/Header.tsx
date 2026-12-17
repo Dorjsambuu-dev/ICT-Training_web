@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav, site } from "@/data/site";
+import Logo from "@/components/Logo";
 
 export default function Header() {
   const pathname = usePathname();
@@ -31,14 +32,14 @@ export default function Header() {
       }`}
     >
       <div className="container-page flex h-16 items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 font-bold text-slate-900">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-500 text-white">
-            T
-          </span>
-          <span>{site.name}</span>
+        <Link href="/" aria-label={site.name} className="text-slate-900">
+          <Logo />
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Үндсэн цэс">
+        <nav
+          className="hidden items-center gap-1 md:flex"
+          aria-label="Үндсэн цэс"
+        >
           {nav.map((item) => (
             <Link
               key={item.href}
@@ -64,7 +65,15 @@ export default function Header() {
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+          >
             {open ? (
               <path d="M6 6l12 12M18 6L6 18" />
             ) : (
@@ -75,7 +84,10 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="container-page flex flex-col gap-1 pb-4 md:hidden" aria-label="Гар утасны цэс">
+        <nav
+          className="container-page flex flex-col gap-1 pb-4 md:hidden"
+          aria-label="Гар утасны цэс"
+        >
           {nav.map((item) => (
             <Link
               key={item.href}

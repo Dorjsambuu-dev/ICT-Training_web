@@ -3,12 +3,10 @@ import CourseCard from "@/components/CourseCard";
 import CountUp from "@/components/CountUp";
 import Faq from "@/components/Faq";
 import { courses } from "@/data/courses";
-import { posts, formatDate } from "@/data/blogs";
 import { faqs, partners, reviews, site, stats } from "@/data/site";
 
 export default function HomePage() {
   const featured = courses.slice(0, 3);
-  const latest = posts.slice(0, 3);
   const marquee = [...partners, ...partners];
 
   return (
@@ -25,10 +23,11 @@ export default function HomePage() {
           </p>
           <h1 className="animate-fadeUp mt-5 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-6xl [animation-delay:80ms]">
             Мэргэжлийн <span className="text-gradient">IT инженер</span> болох
-            замаа бидэнтэй хамт эхлүүл
+            замаа бидэнтэй хамт эхлүүлээрэй
           </h1>
           <p className="animate-fadeUp mt-6 max-w-2xl text-lg text-slate-600 [animation-delay:160ms]">
-            {site.description} Бодит лаборатори, туршлагатай багш, төгсөлтийн төсөл.
+            {site.description} Бодит лаборатори, туршлагатай багш, төгсөлтийн
+            төсөл.
           </p>
           <div className="animate-fadeUp mt-9 flex flex-wrap gap-3 [animation-delay:240ms]">
             <Link href="/courses" className="btn-primary">
@@ -59,7 +58,10 @@ export default function HomePage() {
       <section className="container-page mt-24">
         <div className="flex items-end justify-between gap-4">
           <h2 className="section-title">Онцлох сургалтууд</h2>
-          <Link href="/courses" className="text-sm font-medium text-brand-400 hover:underline">
+          <Link
+            href="/courses"
+            className="text-sm font-medium text-brand-400 hover:underline"
+          >
             Бүгдийг харах →
           </Link>
         </div>
@@ -75,13 +77,24 @@ export default function HomePage() {
         <h2 className="section-title">Яагаад бид вэ?</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {[
-            ["Практик лаборатори", "Сургалтын цагийн 70 хүртэлх хувийг бодит лабораторийн даалгавар эзэлнэ."],
-            ["Салбарын багш нар", "Мэргэжлээрээ ажиллаж буй инженерүүд өөрсдийн туршлагаас хуваалцана."],
-            ["Төгсөлтийн төсөл", "Сургалт бүрийн төгсгөлд портфолиод оруулах боломжтой төсөл гүйцэтгэнэ."],
+            [
+              "Практик лаборатори",
+              "Сургалтын цагийн 70 хүртэлх хувийг бодит лабораторийн даалгавар эзэлнэ.",
+            ],
+            [
+              "Салбарын багш нар",
+              "Мэргэжлээрээ ажиллаж буй инженерүүд өөрсдийн туршлагаас хуваалцана.",
+            ],
+            [
+              "Төгсөлтийн төсөл",
+              "Сургалт бүрийн төгсгөлд портфолиод оруулах боломжтой төсөл гүйцэтгэнэ.",
+            ],
           ].map(([title, text]) => (
             <div key={title} className="card p-6">
               <h3 className="font-semibold text-slate-900">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">{text}</p>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                {text}
+              </p>
             </div>
           ))}
         </div>
@@ -95,7 +108,10 @@ export default function HomePage() {
         <div className="relative mt-6 overflow-hidden border-y border-slate-100 py-6 [mask-image:linear-gradient(90deg,transparent,#000_15%,#000_85%,transparent)]">
           <div className="flex w-max animate-marquee gap-12 whitespace-nowrap">
             {marquee.map((p, i) => (
-              <span key={`${p}-${i}`} className="text-xl font-semibold text-slate-500">
+              <span
+                key={`${p}-${i}`}
+                className="text-xl font-semibold text-slate-500"
+              >
                 {p}
               </span>
             ))}
@@ -121,51 +137,32 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Blog */}
-      <section className="container-page mt-24">
-        <div className="flex items-end justify-between gap-4">
-          <h2 className="section-title">Блог</h2>
-          <Link href="/blogs" className="text-sm font-medium text-brand-400 hover:underline">
-            Бүгдийг харах →
-          </Link>
-        </div>
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {latest.map((p) => (
-            <Link
-              key={p.slug}
-              href={`/blogs/${p.slug}`}
-              className="card group p-6 hover:border-brand-400/50"
-            >
-              <p className="text-xs text-slate-500">
-                {p.category} · {formatDate(p.date)}
-              </p>
-              <h3 className="mt-3 font-semibold text-slate-900 group-hover:text-brand-400">{p.title}</h3>
-              <p className="mt-2 text-sm text-slate-600">{p.excerpt}</p>
-            </Link>
-          ))}
-        </div>
-      </section>
-
       {/* FAQ */}
-      <section className="container-page mt-24 max-w-3xl">
-        <h2 className="section-title">Түгээмэл асуултууд</h2>
-        <div className="mt-8">
+      <section className="container-page mt-24">
+        <h2 className="section-title text-center">Түгээмэл асуултууд</h2>
+        <div className="mt-8 max-w-3xl mx-auto">
           <Faq items={faqs} />
         </div>
       </section>
 
       {/* CTA */}
       <section className="container-page mt-24">
-        <div className="card card-dark !rounded-3xl p-10 text-center sm:p-14">
-          <h2 className="text-2xl font-bold text-white sm:text-3xl">
-            Өнөөдөр эхлэхэд бэлэн үү?
-          </h2>
-          <p className="mx-auto mt-3 max-w-xl text-slate-200">
-            Сургалтад бүртгүүлж, мэргэжлийн замналаа тодорхойл.
-          </p>
-          <Link href="/contact" className="btn-light mt-7">
-            Бүртгүүлэх
-          </Link>
+        <div className="relative overflow-hidden rounded-3xl bg-[#002766] p-10 text-center sm:p-14">
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_90%_at_50%_0%,rgba(26,134,250,0.2),transparent)]"
+          />
+          <div className="relative">
+            <h2 className="text-2xl font-bold text-white sm:text-3xl">
+              Өнөөдөр эхлэхэд бэлэн үү?
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-slate-200">
+              Сургалтад бүртгүүлж, мэргэжлийн замналаа тодорхойл.
+            </p>
+            <Link href="/contact" className="btn-light mt-7">
+              Бүртгүүлэх
+            </Link>
+          </div>
         </div>
       </section>
     </>

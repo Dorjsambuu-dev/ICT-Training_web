@@ -1,11 +1,11 @@
 export const site = {
-  name: "TechPath Academy",
-  tagline: "Технологийн замнал эндээс эхэлнэ",
+  name: "ICT Training",
+  tagline: "Монгол инженер, дэлхийн түвшний инженер",
   description:
-    "IT болон инженерийн чиглэлээр практик, төсөлд суурилсан сургалт явуулдаг сургалтын төв.",
-  phone: "+976 0000 0000",
-  email: "hello@techpath.example",
-  address: "Улаанбаатар хот, Сүхбаатар дүүрэг",
+    "Олон улсын инженерийн технологийн шалгалтад бэлтгэх сургалтыг чанартай, үр дүнтэй явуулдаг сургалтын төв.",
+  phone: "+976 7575 9997",
+  email: "info@ict-training.mn",
+  address: "205, Tanan Center, Сүхбаатар дүүрэг",
 };
 
 export const nav = [

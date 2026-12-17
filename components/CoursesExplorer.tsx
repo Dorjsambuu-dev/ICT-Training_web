@@ -18,10 +18,12 @@ export default function CoursesExplorer() {
         (category === "Бүгд" || c.category === category) &&
         (!q ||
           c.title.toLowerCase().includes(q) ||
-          c.summary.toLowerCase().includes(q))
+          c.summary.toLowerCase().includes(q)),
     );
-    if (sort === "price-asc") list = [...list].sort((a, b) => a.price - b.price);
-    if (sort === "price-desc") list = [...list].sort((a, b) => b.price - a.price);
+    if (sort === "price-asc")
+      list = [...list].sort((a, b) => a.price - b.price);
+    if (sort === "price-desc")
+      list = [...list].sort((a, b) => b.price - a.price);
     return list;
   }, [query, category, sort]);
 
@@ -65,7 +67,9 @@ export default function CoursesExplorer() {
         ))}
       </div>
 
-      <p className="mt-6 text-sm text-slate-500">{filtered.length} сургалт олдлоо</p>
+      <p className="mt-6 text-sm text-slate-500">
+        {filtered.length} сургалт олдлоо
+      </p>
 
       {filtered.length === 0 ? (
         <div className="card mt-6 p-10 text-center text-slate-600">
