@@ -22,15 +22,35 @@ export default function CourseDetailPage({ params }: Props) {
 
   return (
     <div className="container-page py-14">
-      <Link href="/courses" className="text-sm text-slate-600 hover:text-brand-400">
+      <Link
+        href="/courses"
+        className="text-sm text-slate-600 hover:text-brand-400"
+      >
         ← Бүх сургалт
       </Link>
 
       <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_380px]">
         <div>
-          <p className="text-sm font-medium text-brand-400">{course.category}</p>
-          <h1 className="mt-2 text-3xl font-extrabold text-slate-900 sm:text-4xl">{course.title}</h1>
-          <p className="mt-4 text-slate-700">{course.description}</p>
+          <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+            {course.logo && (
+              <div className="flex h-24 w-24 shrink-0 items-center justify-center rounded-3xl border border-slate-200 bg-white p-3">
+                <img
+                  src={course.logo}
+                  alt={`${course.title} лого`}
+                  className="h-full w-full object-contain mix-blend-multiply"
+                />
+              </div>
+            )}
+            <div>
+              <p className="text-sm font-medium text-brand-400">
+                {course.category}
+              </p>
+              <h1 className="mt-1 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+                {course.title}
+              </h1>
+            </div>
+          </div>
+          <p className="mt-6 text-slate-700">{course.description}</p>
 
           <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {[
@@ -46,7 +66,9 @@ export default function CourseDetailPage({ params }: Props) {
             ))}
           </dl>
 
-          <h2 className="mt-12 text-xl font-bold text-slate-900">Юу сурах вэ?</h2>
+          <h2 className="mt-12 text-xl font-bold text-slate-900">
+            Юу сурах вэ?
+          </h2>
           <ul className="mt-4 space-y-3">
             {course.outcomes.map((o) => (
               <li key={o} className="flex gap-3 text-slate-700">
@@ -62,10 +84,15 @@ export default function CourseDetailPage({ params }: Props) {
               <details key={s.title} className="card group p-5" open={i === 0}>
                 <summary className="flex cursor-pointer list-none items-center justify-between font-medium text-slate-900">
                   <span>
-                    <span className="mr-3 text-brand-400">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="mr-3 text-brand-400">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
                     {s.title}
                   </span>
-                  <span className="text-brand-400 transition group-open:rotate-45" aria-hidden>
+                  <span
+                    className="text-brand-400 transition group-open:rotate-45"
+                    aria-hidden
+                  >
                     +
                   </span>
                 </summary>
