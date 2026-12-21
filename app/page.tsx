@@ -4,6 +4,7 @@ import CountUp from "@/components/CountUp";
 import Faq from "@/components/Faq";
 import { courses } from "@/data/courses";
 import { faqs, partners, reviews, site, stats } from "@/data/site";
+import Image from "next/image";
 
 export default function HomePage() {
   const featured = courses.slice(0, 3);
@@ -101,19 +102,21 @@ export default function HomePage() {
       </section>
 
       {/* Partners marquee */}
-      <section className="mt-24">
-        <p className="text-center text-sm uppercase tracking-widest text-slate-500">
+      <section className="mt-24 bg-[#002766] py-6">
+        <p className="text-center text-base font-semibold uppercase tracking-widest text-white">
           Хамтрагч байгууллагууд
         </p>
-        <div className="relative mt-6 overflow-hidden border-y border-slate-100 py-6 [mask-image:linear-gradient(90deg,transparent,#000_15%,#000_85%,transparent)]">
-          <div className="flex w-max animate-marquee gap-12 whitespace-nowrap">
+        <div className="relative mt-6 overflow-hidden py-6 [mask-image:linear-gradient(90deg,transparent,#000_15%,#000_85%,transparent)]">
+          <div className="flex w-max animate-marquee items-center">
             {marquee.map((p, i) => (
-              <span
-                key={`${p}-${i}`}
-                className="text-xl font-semibold text-slate-500"
-              >
-                {p}
-              </span>
+              <Image
+                key={`${p.name}-${i}`}
+                src={p.logo}
+                alt={p.name}
+                width={160}
+                height={48}
+                className="mr-12 h-12 w-40 shrink-0 object-contain"
+              />
             ))}
           </div>
         </div>

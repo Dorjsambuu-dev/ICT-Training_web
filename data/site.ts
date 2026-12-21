@@ -24,14 +24,24 @@ export const stats = [
 ];
 
 export const partners = [
-  "Alpha Bank",
-  "Nomad Telecom",
-  "Steppe Mining",
-  "Gobi Logistics",
-  "Khan Systems",
-  "Altan Data",
-  "Orkhon Cloud",
-  "Tengri Soft",
+  { name: "Голомт банк", logo: "/clients/golomt.png" },
+  { name: "Skytel", logo: "/clients/skytel.png" },
+  { name: "Монголбанк", logo: "/clients/mongolbank.png" },
+  { name: "Худалдаа хөгжлийн банк", logo: "/clients/tdb.png" },
+  { name: "CallPro", logo: "/clients/callpro.png" },
+  { name: "Хаан банк", logo: "/clients/khanbank.png" },
+  { name: "Ачит Ихт", logo: "/clients/achit-ikht.png" },
+  { name: "Гааль, татвар", logo: "/clients/gaali-tatwar.png" },
+  { name: "G-Mobile", logo: "/clients/gmobile.png" },
+  { name: "Оюу Толгой", logo: "/clients/oyu-tolgoi.png" },
+  { name: "ITZone", logo: "/clients/itzone.png" },
+  { name: "Summit", logo: "/clients/summit.png" },
+  { name: "Төрийн банк", logo: "/clients/state-bank.png" },
+  { name: "Таван богд", logo: "/clients/tawan-bogd.png" },
+  { name: "Тагнуул", logo: "/clients/tagnuul.png" },
+  { name: "Мобиком", logo: "/clients/mobicom.png" },
+  { name: "Эрдэнэт үйлдвэр", logo: "/clients/erdenet-uildver.png" },
+  { name: "ШУТИС", logo: "/clients/shutis.png" },
 ];
 
 export const reviews = [
