@@ -106,7 +106,7 @@ export const courses: Course[] = [
   },
   {
     slug: "ec-council-ceh-v13",
-    title: "EC-Council CEHv13 - Certified Ethical Hacker",
+    title: "CEHv13 - Certified Ethical Hacker",
     category: "Аюулгүй байдал",
     level: "Дунд",
     duration: "5 өдөр | 40 цаг",
@@ -171,7 +171,7 @@ export const courses: Course[] = [
   },
   {
     slug: "cissp",
-    title: "CISSP - Мэдээллийн аюулгүй байдлын мэргэжилтний бэлтгэл",
+    title: "CISSP - Мэдээллийн аюулгүй байдал",
     category: "Аюулгүй байдал",
     level: "Ахисан",
     duration: "5 өдөр | 40 цаг",

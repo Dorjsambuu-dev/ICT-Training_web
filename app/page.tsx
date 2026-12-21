@@ -74,7 +74,7 @@ export default function HomePage() {
 
       {/* Why us */}
       <section className="container-page mt-24">
-        <h2 className="section-title">Яагаад бид вэ?</h2>
+        <h2 className="section-title">Бидний давуу тал юу вэ ?</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {[
             [
