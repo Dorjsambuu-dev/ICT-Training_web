@@ -131,9 +131,18 @@ export default function HomePage() {
               <blockquote className="flex-1 text-sm leading-relaxed text-slate-700">
                 “{r.text}”
               </blockquote>
-              <figcaption className="mt-5 border-t border-slate-200 pt-4">
-                <p className="font-medium text-slate-900">{r.name}</p>
-                <p className="text-xs text-slate-500">{r.role}</p>
+              <figcaption className="mt-5 flex items-center gap-3 border-t border-slate-200 pt-4">
+                <Image
+                  src={r.avatar}
+                  alt={r.name}
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 shrink-0 rounded-full object-cover"
+                />
+                <div>
+                  <p className="font-medium text-slate-900">{r.name}</p>
+                  <p className="text-xs text-slate-500">{r.role}</p>
+                </div>
               </figcaption>
             </figure>
           ))}
